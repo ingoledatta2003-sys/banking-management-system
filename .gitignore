@@ -1,0 +1,33 @@
+# =========================
+# Spring Boot / Java
+# =========================
+banking-backend/target/
+banking-backend/bin/
+banking-backend/.classpath
+banking-backend/.project
+banking-backend/.settings/
+
+# =========================
+# React
+# =========================
+banking-frontend/node_modules/
+banking-frontend/build/
+banking-frontend/.env
+banking-frontend/.env.local
+
+# =========================
+# Secrets
+# =========================
+.env
+*.env
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# OS
+# =========================
+.DS_Store
+Thumbs.db

@@ -1,0 +1,203 @@
+
+/* ================================
+   SERVICE PAGE
+================================ */
+
+.service-page {
+  min-height: 100vh;
+  padding: 40px;
+  background: #f4f7fb;
+  font-family: Arial, Helvetica, sans-serif;
+  box-sizing: border-box;
+}
+
+/* Header */
+
+.service-header {
+  max-width: 1200px;
+  margin: 0 auto 35px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.service-label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #2563eb;
+}
+
+.service-header h1 {
+  margin: 8px 0 6px;
+  font-size: 36px;
+  color: #0f172a;
+}
+
+.service-header p {
+  margin: 0;
+  color: #64748b;
+  font-size: 16px;
+}
+
+/* Back Button */
+
+.back-button {
+  border: none;
+  background: #ffffff;
+  color: #1d4ed8;
+  padding: 13px 20px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 5px 20px rgba(15, 23, 42, 0.08);
+  transition: 0.25s;
+}
+
+.back-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(15, 23, 42, 0.13);
+}
+
+/* Grid */
+
+.service-grid {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+/* Card */
+
+.service-card {
+  background: #ffffff;
+  padding: 28px;
+  border-radius: 20px;
+  min-height: 245px;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 8px 25px rgba(15, 23, 42, 0.06);
+  transition: all 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 35px rgba(15, 23, 42, 0.12);
+}
+
+/* Icon */
+
+.service-icon {
+  width: 58px;
+  height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 16px;
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+/* Icon backgrounds */
+
+.deposit-icon {
+  background: #dcfce7;
+}
+
+.withdraw-icon {
+  background: #fee2e2;
+}
+
+.transfer-icon {
+  background: #dbeafe;
+}
+
+.transaction-icon {
+  background: #fef3c7;
+}
+
+.account-icon {
+  background: #ede9fe;
+}
+
+.report-icon {
+  background: #cffafe;
+}
+
+/* Content */
+
+.service-card h2 {
+  margin: 0 0 8px;
+  font-size: 21px;
+  color: #0f172a;
+}
+
+.service-card p {
+  margin: 0;
+  color: #64748b;
+  line-height: 1.6;
+  font-size: 14px;
+}
+
+/* Button */
+
+.service-card button {
+  margin-top: auto;
+  padding: 13px 16px;
+  border: none;
+  border-radius: 11px;
+  background: #1d4ed8;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.service-card button:hover {
+  background: #1e40af;
+  transform: translateY(-1px);
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+  .service-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .service-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .service-page {
+    padding: 20px;
+  }
+
+  .service-header h1 {
+    font-size: 28px;
+  }
+
+  .service-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .service-card {
+    min-height: 220px;
+  }
+
+  .back-button {
+    width: 100%;
+  }
+}

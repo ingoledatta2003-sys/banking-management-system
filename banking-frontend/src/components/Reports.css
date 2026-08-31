@@ -1,0 +1,767 @@
+
+/* =========================================
+   NATIONAL TRUST BANK
+   REPORTS UI
+========================================= */
+
+.report-page {
+  min-height: 100vh;
+  padding: 35px 45px;
+  background: #f4f7fb;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #0f172a;
+  box-sizing: border-box;
+}
+
+/* =========================================
+   HEADER
+========================================= */
+
+.report-topbar {
+  max-width: 1250px;
+  margin: 0 auto 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+}
+
+.report-brand {
+  color: #2563eb;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.report-topbar h1 {
+  margin: 7px 0;
+  font-size: 34px;
+  font-weight: 750;
+}
+
+.report-topbar p {
+  margin: 0;
+  color: #64748b;
+  font-size: 15px;
+}
+
+.report-back-btn {
+  border: 1px solid #dbe3ee;
+  background: #ffffff;
+  color: #1d4ed8;
+  padding: 12px 18px;
+  border-radius: 11px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.report-back-btn:hover {
+  background: #eff6ff;
+  transform: translateY(-1px);
+}
+
+/* =========================================
+   FILTER CARD
+========================================= */
+
+.report-filter-card {
+  max-width: 1250px;
+  margin: 0 auto 25px;
+  padding: 25px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  box-shadow: 0 6px 22px rgba(15, 23, 42, 0.05);
+}
+
+.filter-heading {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.filter-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  background: #eff6ff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 23px;
+}
+
+.filter-heading h2 {
+  margin: 0 0 5px;
+  font-size: 19px;
+}
+
+.filter-heading p {
+  margin: 0;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.report-form {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr 1fr auto;
+  gap: 14px;
+  align-items: end;
+}
+
+.report-field {
+  display: flex;
+  flex-direction: column;
+}
+
+.report-field label {
+  margin-bottom: 7px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #475569;
+}
+
+.report-field input,
+.report-field select {
+  height: 45px;
+  width: 100%;
+  padding: 0 13px;
+  border: 1px solid #cbd5e1;
+  border-radius: 9px;
+  outline: none;
+  background: #ffffff;
+  color: #0f172a;
+  box-sizing: border-box;
+  font-size: 13px;
+}
+
+.report-field input:focus,
+.report-field select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.filter-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.generate-btn,
+.clear-btn {
+  height: 45px;
+  padding: 0 17px;
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.generate-btn {
+  border: none;
+  background: #1d4ed8;
+  color: #ffffff;
+}
+
+.generate-btn:hover {
+  background: #1e40af;
+}
+
+.clear-btn {
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  color: #475569;
+}
+
+.clear-btn:hover {
+  background: #f8fafc;
+}
+
+/* =========================================
+   ACCOUNT HEADER
+========================================= */
+
+.account-report-header {
+  max-width: 1250px;
+  margin: 0 auto 20px;
+  padding: 22px 25px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 17px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  box-shadow: 0 5px 18px rgba(15, 23, 42, 0.04);
+}
+
+.account-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.account-avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 15px;
+  background: #eff6ff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 26px;
+}
+
+.account-info span {
+  color: #2563eb;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.account-info h2 {
+  margin: 5px 0 3px;
+  font-size: 20px;
+}
+
+.account-info p {
+  margin: 0;
+  color: #64748b;
+  font-size: 12px;
+}
+
+.report-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.print-btn,
+.download-btn {
+  padding: 11px 16px;
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.print-btn {
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  color: #334155;
+}
+
+.download-btn {
+  border: none;
+  background: #1d4ed8;
+  color: #ffffff;
+}
+
+.print-btn:hover {
+  background: #f8fafc;
+}
+
+.download-btn:hover {
+  background: #1e40af;
+}
+
+/* =========================================
+   SUMMARY CARDS
+========================================= */
+
+.summary-grid {
+  max-width: 1250px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 17px;
+}
+
+.summary-card {
+  background: #ffffff;
+  padding: 21px;
+  border-radius: 16px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 5px 18px rgba(15, 23, 42, 0.04);
+}
+
+.summary-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.summary-top span {
+  color: #64748b;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.summary-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #dbeafe;
+  color: #2563eb;
+  font-weight: 800;
+}
+
+.summary-icon.green {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+.summary-icon.red {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.summary-icon.blue {
+  background: #e0e7ff;
+  color: #4338ca;
+}
+
+.summary-card h2 {
+  margin: 17px 0 6px;
+  font-size: 24px;
+}
+
+.summary-card p {
+  margin: 0;
+  color: #94a3b8;
+  font-size: 11px;
+}
+
+.positive-text {
+  color: #16a34a !important;
+}
+
+.negative-text {
+  color: #dc2626 !important;
+}
+
+.balance-card {
+  border-top: 3px solid #2563eb;
+}
+
+/* =========================================
+   ANALYTICS
+========================================= */
+
+.analytics-grid {
+  max-width: 1250px;
+  margin: 20px auto;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 18px;
+}
+
+.analytics-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 17px;
+  padding: 24px;
+  box-shadow: 0 5px 18px rgba(15, 23, 42, 0.04);
+}
+
+.analytics-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.analytics-title h2 {
+  margin: 0 0 5px;
+  font-size: 18px;
+}
+
+.analytics-title p {
+  margin: 0;
+  color: #64748b;
+  font-size: 12px;
+}
+
+.overview-badge {
+  padding: 6px 10px;
+  border-radius: 20px;
+  background: #eff6ff;
+  color: #2563eb;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.progress-item {
+  margin-bottom: 20px;
+}
+
+.progress-item:last-child {
+  margin-bottom: 0;
+}
+
+.progress-label {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  color: #475569;
+  font-size: 12px;
+}
+
+.progress-label strong {
+  color: #0f172a;
+}
+
+.progress-track {
+  width: 100%;
+  height: 9px;
+  background: #e2e8f0;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress {
+  height: 100%;
+  border-radius: 10px;
+}
+
+.progress.deposits {
+  background: #22c55e;
+}
+
+.progress.withdrawals {
+  background: #ef4444;
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid #f1f5f9;
+  font-size: 12px;
+}
+
+.info-row:last-child {
+  border-bottom: none;
+}
+
+.info-row span {
+  color: #64748b;
+}
+
+.info-row strong {
+  color: #334155;
+}
+
+/* =========================================
+   TRANSACTION TABLE
+========================================= */
+
+.transaction-section {
+  max-width: 1250px;
+  margin: 0 auto;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 17px;
+  overflow: hidden;
+  box-shadow: 0 5px 18px rgba(15, 23, 42, 0.04);
+}
+
+.transaction-header {
+  padding: 22px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.transaction-header h2 {
+  margin: 0 0 5px;
+  font-size: 18px;
+}
+
+.transaction-header p {
+  margin: 0;
+  color: #64748b;
+  font-size: 12px;
+}
+
+.transaction-count {
+  padding: 7px 11px;
+  border-radius: 20px;
+  background: #f1f5f9;
+  color: #475569;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 800px;
+}
+
+thead {
+  background: #f8fafc;
+}
+
+th {
+  padding: 14px 18px;
+  text-align: left;
+  color: #64748b;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.7px;
+}
+
+td {
+  padding: 16px 18px;
+  border-top: 1px solid #f1f5f9;
+  color: #475569;
+  font-size: 12px;
+}
+
+tr:hover td {
+  background: #fafcff;
+}
+
+.transaction-id {
+  color: #1d4ed8;
+}
+
+.type-badge,
+.status-badge {
+  display: inline-block;
+  padding: 5px 9px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.type-badge.deposit {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.type-badge.withdrawal {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.type-badge.transfer {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.status-badge {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.amount-positive {
+  color: #16a34a;
+}
+
+.amount-negative {
+  color: #dc2626;
+}
+
+/* =========================================
+   EMPTY STATE
+========================================= */
+
+.report-empty-state {
+  max-width: 1250px;
+  margin: 30px auto;
+  padding: 75px 25px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  text-align: center;
+}
+
+.empty-state-icon {
+  width: 75px;
+  height: 75px;
+  margin: 0 auto 18px;
+  border-radius: 20px;
+  background: #eff6ff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 34px;
+}
+
+.report-empty-state h2 {
+  margin: 0 0 8px;
+  font-size: 20px;
+}
+
+.report-empty-state p {
+  max-width: 500px;
+  margin: 0 auto;
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.empty-report {
+  padding: 55px 20px;
+  text-align: center;
+}
+
+.empty-icon {
+  font-size: 35px;
+  margin-bottom: 12px;
+}
+
+.empty-report h3 {
+  margin: 0 0 6px;
+}
+
+.empty-report p {
+  margin: 0;
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.report-footer {
+  max-width: 1250px;
+  margin: 20px auto 0;
+  display: flex;
+  justify-content: space-between;
+  color: #94a3b8;
+  font-size: 10px;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1050px) {
+  .report-page {
+    padding: 30px;
+  }
+
+  .report-form {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .filter-buttons {
+    grid-column: span 2;
+  }
+
+  .generate-btn,
+  .clear-btn {
+    flex: 1;
+  }
+
+  .summary-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .analytics-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 650px) {
+  .report-page {
+    padding: 20px 15px;
+  }
+
+  .report-topbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .report-topbar h1 {
+    font-size: 27px;
+  }
+
+  .report-back-btn {
+    width: 100%;
+  }
+
+  .report-form {
+    grid-template-columns: 1fr;
+  }
+
+  .filter-buttons {
+    grid-column: auto;
+  }
+
+  .summary-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .account-report-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .report-actions {
+    width: 100%;
+  }
+
+  .print-btn,
+  .download-btn {
+    flex: 1;
+  }
+
+  .transaction-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .report-footer {
+    flex-direction: column;
+    gap: 6px;
+  }
+}
+
+/* =========================================
+   PRINT
+========================================= */
+
+@media print {
+  .report-page {
+    padding: 0;
+    background: white;
+  }
+
+  .report-topbar,
+  .report-filter-card,
+  .report-back-btn,
+  .report-actions {
+    display: none !important;
+  }
+
+  .summary-grid,
+  .analytics-grid,
+  .transaction-section {
+    max-width: 100%;
+  }
+
+  .report-footer {
+    max-width: 100%;
+  }
+}

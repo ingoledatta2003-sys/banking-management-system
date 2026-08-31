@@ -1,0 +1,321 @@
+.manage-page {
+  min-height: 100vh;
+  background: #f4f7fb;
+  padding: 35px;
+  box-sizing: border-box;
+}
+
+.manage-header {
+  max-width: 1200px;
+  margin: 0 auto 25px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.manage-header h1 {
+  margin: 0;
+  color: #172033;
+  font-size: 30px;
+}
+
+.manage-header p {
+  margin-top: 8px;
+  color: #6b7280;
+}
+
+.create-account-btn {
+  border: none;
+  background: #2563eb;
+  color: white;
+  padding: 13px 20px;
+  border-radius: 9px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.create-account-btn:hover {
+  background: #1d4ed8;
+}
+
+/* Find Account */
+
+.find-account-card {
+  max-width: 1200px;
+  margin: 0 auto 20px;
+
+  background: white;
+  padding: 25px;
+  border-radius: 16px;
+
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.06);
+}
+
+.find-title {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.find-icon {
+  width: 45px;
+  height: 45px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #e8f0ff;
+  border-radius: 10px;
+
+  font-size: 21px;
+}
+
+.find-title h2 {
+  margin: 0;
+  color: #172033;
+  font-size: 19px;
+}
+
+.find-title p {
+  margin: 5px 0 0;
+  color: #6b7280;
+  font-size: 13px;
+}
+
+.find-account-card input {
+  width: 100%;
+  box-sizing: border-box;
+
+  padding: 14px 16px;
+
+  border: 1px solid #d1d5db;
+  border-radius: 9px;
+
+  font-size: 14px;
+  outline: none;
+}
+
+.find-account-card input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+/* Summary */
+
+.account-summary {
+  max-width: 1200px;
+  margin: 0 auto 20px;
+
+  display: flex;
+  gap: 20px;
+}
+
+.account-summary div {
+  background: white;
+  padding: 18px 25px;
+  border-radius: 12px;
+
+  min-width: 150px;
+
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.account-summary strong {
+  display: block;
+  font-size: 25px;
+  color: #2563eb;
+}
+
+.account-summary span {
+  color: #6b7280;
+  font-size: 13px;
+}
+
+/* Accounts */
+
+.accounts-card {
+  max-width: 1200px;
+  margin: 0 auto;
+
+  background: white;
+  border-radius: 16px;
+
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.06);
+
+  overflow: hidden;
+}
+
+.accounts-card-header {
+  padding: 22px 25px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.accounts-card-header h2 {
+  margin: 0;
+  color: #172033;
+  font-size: 19px;
+}
+
+.accounts-card-header p {
+  margin: 5px 0 0;
+  color: #6b7280;
+  font-size: 13px;
+}
+
+.accounts-table-container {
+  overflow-x: auto;
+}
+
+.accounts-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.accounts-table th {
+  background: #f8fafc;
+  padding: 15px;
+  text-align: left;
+
+  color: #64748b;
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+.accounts-table td {
+  padding: 16px 15px;
+  border-top: 1px solid #edf0f3;
+
+  color: #374151;
+  font-size: 13px;
+}
+
+.accounts-table tr:hover {
+  background: #f8fafc;
+}
+
+/* Customer */
+
+.customer-cell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.customer-avatar {
+  width: 38px;
+  height: 38px;
+
+  border-radius: 50%;
+
+  background: #e8f0ff;
+  color: #2563eb;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-weight: 700;
+}
+
+.customer-cell small {
+  display: block;
+  color: #9ca3af;
+  margin-top: 3px;
+}
+
+/* Status */
+
+.status-active {
+  background: #dcfce7;
+  color: #15803d;
+
+  padding: 5px 10px;
+  border-radius: 20px;
+
+  font-size: 11px;
+  font-weight: 600;
+}
+
+/* Buttons */
+
+.view-btn,
+.delete-btn {
+  border: none;
+  padding: 7px 11px;
+  border-radius: 6px;
+  cursor: pointer;
+
+  font-size: 12px;
+  font-weight: 600;
+
+  margin-right: 5px;
+}
+
+.view-btn {
+  background: #e8f0ff;
+  color: #2563eb;
+}
+
+.delete-btn {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.view-btn:hover {
+  background: #dbeafe;
+}
+
+.delete-btn:hover {
+  background: #fecaca;
+}
+
+/* Empty */
+
+.no-accounts {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.no-account-icon {
+  font-size: 45px;
+}
+
+.no-accounts h3 {
+  color: #172033;
+  margin-bottom: 5px;
+}
+
+.no-accounts p {
+  color: #6b7280;
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+  .manage-page {
+    padding: 20px;
+  }
+
+  .manage-header {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .create-account-btn {
+    width: 100%;
+  }
+
+  .account-summary {
+    flex-direction: column;
+  }
+
+  .account-summary div {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
